@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-11-27
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="PutHireV1JobRequirementsByJobRequirementIdBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -23,15 +23,15 @@ public record PutHireV1JobRequirementsByJobRequirementIdBodyDto
 {
     /// <summary>
     /// <para>需求名称</para>
-    /// <para>必填：是</para>
+    /// <para>必填：否</para>
     /// <para>示例值：HR部门春季招聘需求</para>
     /// </summary>
     [JsonPropertyName("name")]
-    public string Name { get; set; } = string.Empty;
+    public string? Name { get; set; }
 
     /// <summary>
     /// <para>需求状态</para>
-    /// <para>必填：是</para>
+    /// <para>必填：否</para>
     /// <para>示例值：1</para>
     /// <para>可选值：<list type="bullet">
     /// <item>1：待启动</item>
@@ -43,15 +43,15 @@ public record PutHireV1JobRequirementsByJobRequirementIdBodyDto
     /// </list></para>
     /// </summary>
     [JsonPropertyName("display_progress")]
-    public int DisplayProgress { get; set; }
+    public int? DisplayProgress { get; set; }
 
     /// <summary>
-    /// <para>需求人数</para>
-    /// <para>必填：是</para>
+    /// <para>需求人数，取值范围需大于0</para>
+    /// <para>必填：否</para>
     /// <para>示例值：11</para>
     /// </summary>
     [JsonPropertyName("head_count")]
-    public int HeadCount { get; set; }
+    public int? HeadCount { get; set; }
 
     /// <summary>
     /// <para>职位性质 ID，可在[枚举常量介绍](https://open.feishu.cn/document/ukTMukTMukTM/uMzM1YjLzMTN24yMzUjN/enum)查阅枚举值。</para>
@@ -302,24 +302,10 @@ public record PutHireV1JobRequirementsByJobRequirementIdBodyDto
     public string? PositionId { get; set; }
 
     /// <summary>
-    /// <para>招聘需求修改确认控制</para>
+    /// <para>人员子类型 ID，CoreHR WKID；未传不主动修改，空串请求清空</para>
     /// <para>必填：否</para>
+    /// <para>示例值：7703482335863064108</para>
     /// </summary>
-    [JsonPropertyName("update_option")]
-    public JobRequirementUpdateOption? UpdateOption { get; set; }
-
-    /// <summary>
-    /// <para>招聘需求修改确认控制</para>
-    /// </summary>
-    public record JobRequirementUpdateOption
-    {
-        /// <summary>
-        /// <para>是否需要修改关联的职位</para>
-        /// <para>必填：否</para>
-        /// <para>示例值：false</para>
-        /// <para>默认值：false</para>
-        /// </summary>
-        [JsonPropertyName("need_update_related_job")]
-        public bool? NeedUpdateRelatedJob { get; set; }
-    }
+    [JsonPropertyName("employee_subtype_id")]
+    public string? EmployeeSubtypeId { get; set; }
 }

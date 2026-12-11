@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2026-05-11
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="GetAttendanceV1ShiftsByShiftIdResponseDto.cs" company="Vicente Yu">
 //     MIT
@@ -367,7 +367,7 @@ public record GetAttendanceV1ShiftsByShiftIdResponseDto
     public record ShiftAttendanceTimeConfigSuffix
     {
         /// <summary>
-        /// <para>应出勤时长，单位为分钟。</para>
+        /// <para>应出勤时长，单位为天。</para>
         /// <para>必填：否</para>
         /// <para>示例值：1</para>
         /// <para>最大值：3</para>
@@ -378,7 +378,7 @@ public record GetAttendanceV1ShiftsByShiftIdResponseDto
         public double? AttendanceTime { get; set; }
 
         /// <summary>
-        /// <para>上半天应出勤时长，单位为分钟。</para>
+        /// <para>上半天应出勤时长，单位为天。</para>
         /// <para>必填：否</para>
         /// <para>示例值：1</para>
         /// <para>最大值：3</para>
@@ -389,7 +389,7 @@ public record GetAttendanceV1ShiftsByShiftIdResponseDto
         public double? OnAttendanceTime { get; set; }
 
         /// <summary>
-        /// <para>下半天应出勤时长，单位为分钟。</para>
+        /// <para>下半天应出勤时长，单位为天。</para>
         /// <para>必填：否</para>
         /// <para>示例值：1</para>
         /// <para>最大值：3</para>

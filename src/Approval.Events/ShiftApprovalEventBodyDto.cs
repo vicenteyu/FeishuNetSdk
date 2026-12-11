@@ -4,7 +4,7 @@
 // Created          : 2024-09-07
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-03-29
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="ShiftApprovalEventBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -75,14 +75,14 @@ public record ShiftApprovalEventBodyDto() : EventBodyDto("shift_approval")
     /// <para>必填：否</para>
     /// </summary>
     [JsonPropertyName("start_time")]
-    public int? StartTime { get; set; }
+    public long? StartTime { get; set; }
 
     /// <summary>
     /// <para>审批结束时间，秒级时间戳。</para>
     /// <para>必填：否</para>
     /// </summary>
     [JsonPropertyName("end_time")]
-    public int? EndTime { get; set; }
+    public long? EndTime { get; set; }
 
     /// <summary>
     /// <para>换班时间。示例格式 `2018-12-01 12:00:00`</para>

@@ -4,7 +4,7 @@
 // Created          : 2024-09-01
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-09-01
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="DriveFileBitableFieldChangedV1EventBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -299,5 +299,5 @@ public record DriveFileBitableFieldChangedV1EventBodyDto() : EventBodyDto("drive
     /// <para>必填：否</para>
     /// </summary>
     [JsonPropertyName("update_time")]
-    public int? UpdateTime { get; set; }
+    public long? UpdateTime { get; set; }
 }

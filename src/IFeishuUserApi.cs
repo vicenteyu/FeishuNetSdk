@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2026-11-20
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="IFeishuUserApi.cs" company="Vicente Yu">
 //     MIT
@@ -1980,7 +1980,7 @@ public interface IFeishuUserApi : IHttpApi
     /// <para>接口ID：6943913881476956187</para>
     /// <para>接口文档：https://open.feishu.cn/document/server-docs/contact-v3/user/get</para>
     /// <para>Authorization：tenant_access_token、user_access_token</para>
-    /// <para>调用该接口获取通讯录中某一用户的信息，包括用户 ID、名称、邮箱、手机号、状态以及所属部门等信息。</para>
+    /// <para>调用该接口获取通讯录中某一用户的信息，包括用户 ID、名称、邮箱、手机号、状态以及所属部门等信息</para>
     /// <para>## 注意事项</para>
     /// <para>使用应用身份（tenant_access_token）调用本接口时，响应结果中不会返回部门路径字段（department_path）。因此，如需获取部门路径字段值，请为应用申请 **获取成员所在部门路径** API 权限，并使用用户身份（user_access_token）调用接口。</para>
     /// <para>权限要求：<list type="bullet">
@@ -22504,6 +22504,16 @@ public interface IFeishuUserApi : IHttpApi
     /// </list>
     /// <para>默认值：open_department_id</para>
     /// </param>
+    /// <param name="user_auth_type">
+    /// <para>必填：否</para>
+    /// <para>仅使用 user_access_token 时生效，指定按管理员还是普通员工身份鉴权；缺省或传空默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
+    /// <list type="bullet">
+    /// <item>user：普通员工身份，按管理后台“安全合规 &gt; 成员权限”中的成员字段可见范围。参考[管理员设置成员字段可见范围](https://www.feishu.cn/hc/zh-CN/articles/360049067481-%E7%AE%A1%E7%90%86%E5%91%98%E8%AE%BE%E7%BD%AE%E6%88%90%E5%91%98%E5%AD%97%E6%AE%B5%E5%8F%AF%E8%A7%81%E8%8C%83%E5%9B%B4)</item>
+    /// <item>admin_user：管理员身份，按管理范围、分级分权和字段权限校验；拥有多个管理员身份时取最大管理范围。详见[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
+    /// </list>
+    /// <para>默认值：null</para>
+    /// </param>
     /// <param name="dto">请求体</param>
     /// <param name="cancellation_token">取消操作的令牌</param>
     /// <param name="access_token">用户凭证</param>
@@ -22513,6 +22523,7 @@ public interface IFeishuUserApi : IHttpApi
         [JsonContent] Directory.PostDirectoryV1EmployeesMgetBodyDto dto,
         [PathQuery] string? employee_id_type = "open_id",
         [PathQuery] string? department_id_type = "open_department_id",
+        [PathQuery] string? user_auth_type = null,
         CancellationToken cancellation_token = default);
 
     /// <summary>
@@ -22817,6 +22828,16 @@ public interface IFeishuUserApi : IHttpApi
     /// </list>
     /// <para>默认值：open_department_id</para>
     /// </param>
+    /// <param name="user_auth_type">
+    /// <para>必填：否</para>
+    /// <para>仅使用 user_access_token 时生效，指定按管理员还是普通员工身份鉴权；缺省或传空默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
+    /// <list type="bullet">
+    /// <item>user：普通员工身份，按管理后台“安全合规 &gt; 成员权限”中的搜索权限鉴权。详见[管理员设置搜索权限](https://www.feishu.cn/hc/zh-CN/articles/405946781714-%E7%AE%A1%E7%90%86%E5%91%98%E8%AE%BE%E7%BD%AE%E6%90%9C%E7%B4%A2%E6%9D%83%E9%99%90)</item>
+    /// <item>admin_user：管理员身份，按管理范围、分级分权和字段权限校验；拥有多个管理员身份时取最大管理范围。详见[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
+    /// </list>
+    /// <para>默认值：null</para>
+    /// </param>
     /// <param name="dto">请求体</param>
     /// <param name="cancellation_token">取消操作的令牌</param>
     /// <param name="access_token">用户凭证</param>
@@ -22826,6 +22847,7 @@ public interface IFeishuUserApi : IHttpApi
         [JsonContent] Directory.PostDirectoryV1EmployeesSearchBodyDto dto,
         [PathQuery] string? employee_id_type = "open_id",
         [PathQuery] string? department_id_type = "open_department_id",
+        [PathQuery] string? user_auth_type = null,
         CancellationToken cancellation_token = default);
 
     /// <summary>
@@ -22919,11 +22941,11 @@ public interface IFeishuUserApi : IHttpApi
     /// </param>
     /// <param name="user_auth_type">
     /// <para>必填：否</para>
-    /// <para>UAT鉴权身份，默认管理员</para>
-    /// <para>示例值：admin</para>
+    /// <para>仅在使用 user_access_token 时生效，指定本次按管理员还是普通员工身份鉴权；缺省或传空值默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
     /// <list type="bullet">
-    /// <item>user：普通员工</item>
-    /// <item>admin_user：管理员身份</item>
+    /// <item>user：普通员工身份，按照成员可自行修改的字段权限鉴权</item>
+    /// <item>admin_user：管理员身份，按当前管理员的管理范围、分级分权及字段权限校验；拥有多个可查看该成员的管理员身份时，管理范围取最大集。配置参考[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
     /// </list>
     /// <para>默认值：null</para>
     /// </param>
@@ -33311,6 +33333,32 @@ public interface IFeishuUserApi : IHttpApi
     System.Threading.Tasks.Task<FeishuResponse<Mail.GetMailV1UserMailboxesByUserMailboxIdSettingsAutoReplyResponseDto>> GetMailV1UserMailboxesByUserMailboxIdSettingsAutoReplyAsync(
         UserAccessToken access_token,
         [PathQuery] string user_mailbox_id,
+        CancellationToken cancellation_token = default);
+
+    /// <summary>
+    /// <para>【飞书妙搭】查询应用日志</para>
+    /// <para>接口ID：7716970738935679993</para>
+    /// <para>接口文档：https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/spark-v1/app/search_logs</para>
+    /// <para>Authorization：user_access_token</para>
+    /// <para>查询指定应用的日志，支持按环境、时间范围、日志级别和关键词筛选。</para>
+    /// <para>权限要求：<list type="bullet">
+    /// <item>spark:app:read</item>
+    /// </list></para>
+    /// </summary>
+    /// <param name="app_id">
+    /// <para>路径参数</para>
+    /// <para>必填：是</para>
+    /// <para>应用唯一标识，系统自动生成，用于在接口中定位具体应用。可通过应用创建接口或开发者后台获取</para>
+    /// <para>示例值：app_4k3mhr4z8x3g9</para>
+    /// </param>
+    /// <param name="dto">请求体</param>
+    /// <param name="cancellation_token">取消操作的令牌</param>
+    /// <param name="access_token">用户凭证</param>
+    [HttpPost("/open-apis/spark/v1/apps/{app_id}/search_logs")]
+    System.Threading.Tasks.Task<FeishuResponse<Miaoda.PostSparkV1AppsByAppIdSearchLogsResponseDto>> PostSparkV1AppsByAppIdSearchLogsAsync(
+        UserAccessToken access_token,
+        [PathQuery] string app_id,
+        [JsonContent] Miaoda.PostSparkV1AppsByAppIdSearchLogsBodyDto dto,
         CancellationToken cancellation_token = default);
 }
 

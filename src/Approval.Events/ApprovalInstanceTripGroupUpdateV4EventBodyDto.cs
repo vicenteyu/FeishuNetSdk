@@ -4,7 +4,7 @@
 // Created          : 2024-09-07
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-05-25
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="ApprovalInstanceTripGroupUpdateV4EventBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -45,14 +45,14 @@ public record ApprovalInstanceTripGroupUpdateV4EventBodyDto() : EventBodyDto("ap
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("start_time")]
-        public int? StartTime { get; set; }
+        public long? StartTime { get; set; }
 
         /// <summary>
         /// <para>审批结束时间，秒级时间戳。</para>
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("end_time")]
-        public int? EndTime { get; set; }
+        public long? EndTime { get; set; }
 
         /// <summary>
         /// <para>出差详细信息。</para>

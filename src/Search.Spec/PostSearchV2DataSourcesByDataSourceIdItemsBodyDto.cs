@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-06-24
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="PostSearchV2DataSourcesByDataSourceIdItemsBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -113,7 +113,7 @@ public record PostSearchV2DataSourcesByDataSourceIdItemsBodyDto
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("create_time")]
-        public int? CreateTime { get; set; }
+        public long? CreateTime { get; set; }
 
         /// <summary>
         /// <para>数据项的更新时间。Unix 时间，单位为秒</para>
@@ -121,7 +121,7 @@ public record PostSearchV2DataSourcesByDataSourceIdItemsBodyDto
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("update_time")]
-        public int? UpdateTime { get; set; }
+        public long? UpdateTime { get; set; }
 
         /// <summary>
         /// <para>移动端搜索命中的跳转地址。如果您PC端和移动端有不同的跳转地址，可以在这里写入移动端专用的url，我们会在搜索时为您选择合适的地址</para>

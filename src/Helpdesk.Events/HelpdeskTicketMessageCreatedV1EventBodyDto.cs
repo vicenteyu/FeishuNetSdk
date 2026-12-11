@@ -4,7 +4,7 @@
 // Created          : 2024-09-01
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-09-01
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="HelpdeskTicketMessageCreatedV1EventBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -122,7 +122,7 @@ public record HelpdeskTicketMessageCreatedV1EventBodyDto() : EventBodyDto("helpd
             /// <para>必填：否</para>
             /// </summary>
             [JsonPropertyName("id")]
-            public int? Id { get; set; }
+            public long? Id { get; set; }
 
             /// <summary>
             /// <para>备注人头像</para>

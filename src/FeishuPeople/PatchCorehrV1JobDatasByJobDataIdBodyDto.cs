@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-04-18
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="PatchCorehrV1JobDatasByJobDataIdBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -208,7 +208,6 @@ public record PatchCorehrV1JobDatasByJobDataIdBodyDto
 
     /// <summary>
     /// <para>成本中心分摊信息</para>
-    /// <para>- 当 version_id 有值时，不支持该字段</para>
     /// <para>必填：否</para>
     /// </summary>
     [JsonPropertyName("cost_center_rate")]
@@ -216,7 +215,6 @@ public record PatchCorehrV1JobDatasByJobDataIdBodyDto
 
     /// <summary>
     /// <para>成本中心分摊信息</para>
-    /// <para>- 当 version_id 有值时，不支持该字段</para>
     /// </summary>
     public record SupportCostCenterItem
     {
@@ -262,6 +260,14 @@ public record PatchCorehrV1JobDatasByJobDataIdBodyDto
     /// </summary>
     [JsonPropertyName("service_company")]
     public string? ServiceCompany { get; set; }
+
+    /// <summary>
+    /// <para>人员子类型 ID</para>
+    /// <para>必填：否</para>
+    /// <para>示例值：6890452208593372680</para>
+    /// </summary>
+    [JsonPropertyName("employee_subtype_id")]
+    public string? EmployeeSubtypeId { get; set; }
 
     /// <summary>
     /// <para>通道 ID</para>

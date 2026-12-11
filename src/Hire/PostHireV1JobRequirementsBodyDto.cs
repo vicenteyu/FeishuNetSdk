@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-11-27
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="PostHireV1JobRequirementsBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -306,4 +306,12 @@ public record PostHireV1JobRequirementsBodyDto
     /// </summary>
     [JsonPropertyName("position_id")]
     public string? PositionId { get; set; }
+
+    /// <summary>
+    /// <para>人员子类型 ID，CoreHR WKID；未传不提交，空串按表单必填规则校验</para>
+    /// <para>必填：否</para>
+    /// <para>示例值：7703482335863064108</para>
+    /// </summary>
+    [JsonPropertyName("employee_subtype_id")]
+    public string? EmployeeSubtypeId { get; set; }
 }
