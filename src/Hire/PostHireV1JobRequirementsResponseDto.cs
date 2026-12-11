@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-07-02
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="PostHireV1JobRequirementsResponseDto.cs" company="Vicente Yu">
 //     MIT
@@ -604,5 +604,56 @@ public record PostHireV1JobRequirementsResponseDto
         /// </summary>
         [JsonPropertyName("approval_status")]
         public int? ApprovalStatus { get; set; }
+
+        /// <summary>
+        /// <para>招聘需求招聘进展统计数值</para>
+        /// <para>必填：否</para>
+        /// </summary>
+        [JsonPropertyName("count_data")]
+        public JrCountDataInfo? CountData { get; set; }
+
+        /// <summary>
+        /// <para>招聘需求招聘进展统计数值</para>
+        /// </summary>
+        public record JrCountDataInfo
+        {
+            /// <summary>
+            /// <para>Offer 沟通中的数量</para>
+            /// <para>必填：否</para>
+            /// <para>示例值：1</para>
+            /// <para>最大值：999999999999</para>
+            /// <para>最小值：0</para>
+            /// </summary>
+            [JsonPropertyName("offer_count")]
+            public int? OfferCount { get; set; }
+
+            /// <summary>
+            /// <para>待入职中的数量</para>
+            /// <para>必填：否</para>
+            /// <para>示例值：2</para>
+            /// <para>最大值：999999999999</para>
+            /// <para>最小值：0</para>
+            /// </summary>
+            [JsonPropertyName("pre_hire_count")]
+            public int? PreHireCount { get; set; }
+
+            /// <summary>
+            /// <para>已完成的数量</para>
+            /// <para>必填：否</para>
+            /// <para>示例值：3</para>
+            /// <para>最大值：999999999999</para>
+            /// <para>最小值：0</para>
+            /// </summary>
+            [JsonPropertyName("complete_count")]
+            public int? CompleteCount { get; set; }
+        }
+
+        /// <summary>
+        /// <para>人员子类型 ID，CoreHR WKID，不受 employee_type_id_type 影响</para>
+        /// <para>必填：否</para>
+        /// <para>示例值：7703482335863064108</para>
+        /// </summary>
+        [JsonPropertyName("employee_subtype_id")]
+        public string? EmployeeSubtypeId { get; set; }
     }
 }

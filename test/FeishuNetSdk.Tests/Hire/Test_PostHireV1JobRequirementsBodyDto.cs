@@ -4,7 +4,7 @@
 // Created          : 2025-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-06-24
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="Test_PostHireV1JobRequirementsBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -67,7 +67,8 @@ public class Test_PostHireV1JobRequirementsBodyDto : TestBase
         "6930815272790114324"
     ],
     "employment_job_id": "6807407987381831949",
-    "position_id": "7094136522860922111"
+    "position_id": "7094136522860922111",
+    "employee_subtype_id": "7703482335863064108"
 }
 """;
         var result = Deserialize<FeishuNetSdk.Hire.PostHireV1JobRequirementsBodyDto>(json);

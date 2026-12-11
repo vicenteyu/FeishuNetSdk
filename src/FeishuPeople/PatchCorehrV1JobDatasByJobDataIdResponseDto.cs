@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-04-18
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="PatchCorehrV1JobDatasByJobDataIdResponseDto.cs" company="Vicente Yu">
 //     MIT
@@ -26,12 +26,12 @@ public record PatchCorehrV1JobDatasByJobDataIdResponseDto
     /// <para>必填：否</para>
     /// </summary>
     [JsonPropertyName("job_data")]
-    public PatchCorehrV1JobDatasByJobDataIdResponseDtoJobData? JobData { get; set; }
+    public JobDataSuffix? JobData { get; set; }
 
     /// <summary>
     /// <para>任职信息</para>
     /// </summary>
-    public record PatchCorehrV1JobDatasByJobDataIdResponseDtoJobData
+    public record JobDataSuffix
     {
         /// <summary>
         /// <para>任职信息 ID</para>
@@ -322,6 +322,14 @@ public record PatchCorehrV1JobDatasByJobDataIdResponseDto
         /// </summary>
         [JsonPropertyName("service_company")]
         public string? ServiceCompany { get; set; }
+
+        /// <summary>
+        /// <para>人员子类型 ID</para>
+        /// <para>必填：否</para>
+        /// <para>示例值：6890452208593372680</para>
+        /// </summary>
+        [JsonPropertyName("employee_subtype_id")]
+        public string? EmployeeSubtypeId { get; set; }
 
         /// <summary>
         /// <para>通道 ID</para>

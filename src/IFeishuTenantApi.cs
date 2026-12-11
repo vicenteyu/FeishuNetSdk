@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2026-11-20
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="IFeishuTenantApi.cs" company="Vicente Yu">
 //     MIT
@@ -3789,7 +3789,7 @@ public interface IFeishuTenantApi : IHttpApi
     /// <para>接口ID：6943913881476956187</para>
     /// <para>接口文档：https://open.feishu.cn/document/server-docs/contact-v3/user/get</para>
     /// <para>Authorization：tenant_access_token、user_access_token</para>
-    /// <para>调用该接口获取通讯录中某一用户的信息，包括用户 ID、名称、邮箱、手机号、状态以及所属部门等信息。</para>
+    /// <para>调用该接口获取通讯录中某一用户的信息，包括用户 ID、名称、邮箱、手机号、状态以及所属部门等信息</para>
     /// <para>## 注意事项</para>
     /// <para>使用应用身份（tenant_access_token）调用本接口时，响应结果中不会返回部门路径字段（department_path）。因此，如需获取部门路径字段值，请为应用申请 **获取成员所在部门路径** API 权限，并使用用户身份（user_access_token）调用接口。</para>
     /// <para>权限要求：<list type="bullet">
@@ -46357,6 +46357,16 @@ public interface IFeishuTenantApi : IHttpApi
     /// </list>
     /// <para>默认值：open_department_id</para>
     /// </param>
+    /// <param name="user_auth_type">
+    /// <para>必填：否</para>
+    /// <para>仅使用 user_access_token 时生效，指定按管理员还是普通员工身份鉴权；缺省或传空默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
+    /// <list type="bullet">
+    /// <item>user：普通员工身份，按管理后台“安全合规 &gt; 成员权限”中的成员字段可见范围。参考[管理员设置成员字段可见范围](https://www.feishu.cn/hc/zh-CN/articles/360049067481-%E7%AE%A1%E7%90%86%E5%91%98%E8%AE%BE%E7%BD%AE%E6%88%90%E5%91%98%E5%AD%97%E6%AE%B5%E5%8F%AF%E8%A7%81%E8%8C%83%E5%9B%B4)</item>
+    /// <item>admin_user：管理员身份，按管理范围、分级分权和字段权限校验；拥有多个管理员身份时取最大管理范围。详见[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
+    /// </list>
+    /// <para>默认值：null</para>
+    /// </param>
     /// <param name="dto">请求体</param>
     /// <param name="cancellation_token">取消操作的令牌</param>
     [HttpPost("/open-apis/directory/v1/employees/mget")]
@@ -46364,6 +46374,7 @@ public interface IFeishuTenantApi : IHttpApi
         [JsonContent] Directory.PostDirectoryV1EmployeesMgetBodyDto dto,
         [PathQuery] string? employee_id_type = "open_id",
         [PathQuery] string? department_id_type = "open_department_id",
+        [PathQuery] string? user_auth_type = null,
         CancellationToken cancellation_token = default);
 
     /// <summary>
@@ -46660,6 +46671,16 @@ public interface IFeishuTenantApi : IHttpApi
     /// </list>
     /// <para>默认值：open_department_id</para>
     /// </param>
+    /// <param name="user_auth_type">
+    /// <para>必填：否</para>
+    /// <para>仅使用 user_access_token 时生效，指定按管理员还是普通员工身份鉴权；缺省或传空默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
+    /// <list type="bullet">
+    /// <item>user：普通员工身份，按管理后台“安全合规 &gt; 成员权限”中的搜索权限鉴权。详见[管理员设置搜索权限](https://www.feishu.cn/hc/zh-CN/articles/405946781714-%E7%AE%A1%E7%90%86%E5%91%98%E8%AE%BE%E7%BD%AE%E6%90%9C%E7%B4%A2%E6%9D%83%E9%99%90)</item>
+    /// <item>admin_user：管理员身份，按管理范围、分级分权和字段权限校验；拥有多个管理员身份时取最大管理范围。详见[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
+    /// </list>
+    /// <para>默认值：null</para>
+    /// </param>
     /// <param name="dto">请求体</param>
     /// <param name="cancellation_token">取消操作的令牌</param>
     [HttpPost("/open-apis/directory/v1/employees/search")]
@@ -46667,6 +46688,7 @@ public interface IFeishuTenantApi : IHttpApi
         [JsonContent] Directory.PostDirectoryV1EmployeesSearchBodyDto dto,
         [PathQuery] string? employee_id_type = "open_id",
         [PathQuery] string? department_id_type = "open_department_id",
+        [PathQuery] string? user_auth_type = null,
         CancellationToken cancellation_token = default);
 
     /// <summary>
@@ -46758,11 +46780,11 @@ public interface IFeishuTenantApi : IHttpApi
     /// </param>
     /// <param name="user_auth_type">
     /// <para>必填：否</para>
-    /// <para>UAT鉴权身份，默认管理员</para>
-    /// <para>示例值：admin</para>
+    /// <para>仅在使用 user_access_token 时生效，指定本次按管理员还是普通员工身份鉴权；缺省或传空值默认 admin_user</para>
+    /// <para>示例值：admin_user</para>
     /// <list type="bullet">
-    /// <item>user：普通员工</item>
-    /// <item>admin_user：管理员身份</item>
+    /// <item>user：普通员工身份，按照成员可自行修改的字段权限鉴权</item>
+    /// <item>admin_user：管理员身份，按当前管理员的管理范围、分级分权及字段权限校验；拥有多个可查看该成员的管理员身份时，管理范围取最大集。配置参考[管理员创建管理员角色及分配权限](https://www.feishu.cn/hc/zh-CN/articles/360043495213-%E7%AE%A1%E7%90%86%E5%91%98%E5%88%9B%E5%BB%BA%E7%AE%A1%E7%90%86%E5%91%98%E8%A7%92%E8%89%B2%E5%8F%8A%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90)</item>
     /// </list>
     /// <para>默认值：null</para>
     /// </param>
@@ -60947,6 +60969,30 @@ public interface IFeishuTenantApi : IHttpApi
         CancellationToken cancellation_token = default);
 
     /// <summary>
+    /// <para>【飞书人事（企业版）】加签/减签审批人</para>
+    /// <para>接口ID：7649325964702632919</para>
+    /// <para>接口文档：https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/corehr-v2/pre_hire/add_or_remove_approver</para>
+    /// <para>Authorization：tenant_access_token</para>
+    /// <para>在员工入职流程的审批流转环节中，支持对当前审批节点执行添加审批人、移除已有审批人操作。</para>
+    /// <para>权限要求：<list type="bullet">
+    /// <item>corehr:pre_hire:add_or_remove_approver</item>
+    /// </list></para>
+    /// </summary>
+    /// <param name="pre_hire_id">
+    /// <para>路径参数</para>
+    /// <para>必填：是</para>
+    /// <para>待入职ID，可从待入职列表接口获取。</para>
+    /// <para>示例值：7639732616695367212</para>
+    /// </param>
+    /// <param name="dto">请求体</param>
+    /// <param name="cancellation_token">取消操作的令牌</param>
+    [HttpPost("/open-apis/corehr/v2/pre_hires/{pre_hire_id}/add_or_remove_approver")]
+    System.Threading.Tasks.Task<FeishuResponse<Corehr.PostCorehrV2PreHiresByPreHireIdAddOrRemoveApproverResponseDto>> PostCorehrV2PreHiresByPreHireIdAddOrRemoveApproverAsync(
+        [PathQuery] string pre_hire_id,
+        [JsonContent] Corehr.PostCorehrV2PreHiresByPreHireIdAddOrRemoveApproverBodyDto dto,
+        CancellationToken cancellation_token = default);
+
+    /// <summary>
     /// <para>【消息与群组】搜索群组</para>
     /// <para>接口ID：7649732836954606572</para>
     /// <para>接口文档：https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/group/im-v2/chat/search</para>
@@ -61672,6 +61718,36 @@ public interface IFeishuTenantApi : IHttpApi
     System.Threading.Tasks.Task<FeishuResponse> PostCorehrV2SeverancePaysRevokeAsync(
         [JsonContent] Corehr.PostCorehrV2SeverancePaysRevokeBodyDto dto,
         [PathQuery] string? user_id_type = "people_corehr_id",
+        CancellationToken cancellation_token = default);
+
+    /// <summary>
+    /// <para>【飞书人事（企业版）】获取入职流程列表</para>
+    /// <para>接口ID：7711671141139844044</para>
+    /// <para>接口文档：https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/corehr-v2/onboarding_flow/list</para>
+    /// <para>Authorization：tenant_access_token</para>
+    /// <para>入职系统配置好流程后，通过此接口获取所有流程列表</para>
+    /// <para>权限要求：<list type="bullet">
+    /// <item>corehr:pre_hire:read</item>
+    /// <item>corehr:pre_hire:write</item>
+    /// </list></para>
+    /// </summary>
+    /// <param name="page_token">
+    /// <para>必填：否</para>
+    /// <para>分页标记，第一次请求不填，表示从头开始遍历；分页查询结果还有更多项时会同时返回新的 page_token，下次遍历可采用该 page_token 获取查询结果</para>
+    /// <para>示例值：eVQrYzJBNDNONlk4VFZBZVlSdzlKdFJ4bVVHVExENDNKVHoxaVdiVnViQT0=</para>
+    /// <para>默认值：null</para>
+    /// </param>
+    /// <param name="page_size">
+    /// <para>必填：否</para>
+    /// <para>分页大小</para>
+    /// <para>示例值：10</para>
+    /// <para>默认值：20</para>
+    /// </param>
+    /// <param name="cancellation_token">取消操作的令牌</param>
+    [HttpGet("/open-apis/corehr/v2/onboarding_flows")]
+    System.Threading.Tasks.Task<FeishuResponse<Corehr.GetCorehrV2OnboardingFlowsResponseDto>> GetCorehrV2OnboardingFlowsAsync(
+        [PathQuery] string? page_token = null,
+        [PathQuery] int? page_size = 20,
         CancellationToken cancellation_token = default);
 }
 

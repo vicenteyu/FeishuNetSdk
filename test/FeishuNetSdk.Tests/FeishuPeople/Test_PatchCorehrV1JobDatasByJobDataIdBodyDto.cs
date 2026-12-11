@@ -4,7 +4,7 @@
 // Created          : 2025-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-06-24
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="Test_PatchCorehrV1JobDatasByJobDataIdBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -63,6 +63,7 @@ public class Test_PatchCorehrV1JobDatasByJobDataIdBodyDto : TestBase
         "enum_name": "example"
     },
     "service_company": "6890452208593372680",
+    "employee_subtype_id": "6890452208593372680",
     "pathway_id": "6890452208593372671"
 }
 """;

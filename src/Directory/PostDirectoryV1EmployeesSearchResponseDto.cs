@@ -4,12 +4,12 @@
 // Created          : 2025-05-25
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-07-11
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="PostDirectoryV1EmployeesSearchResponseDto.cs" company="Vicente Yu">
 //     MIT
 // </copyright>
-// <summary>搜索员工 响应体</summary>
+// <summary>搜索员工信息 响应体</summary>
 // ************************************************************************
 namespace FeishuNetSdk.Directory;
 /// <summary>
@@ -616,7 +616,7 @@ public record PostDirectoryV1EmployeesSearchResponseDto
             /// <para>最小长度：0</para>
             /// </summary>
             [JsonPropertyName("subscription_ids")]
-            public string[]? SubscriptionIds { get; set; }
+            public long[]? SubscriptionIds { get; set; }
         }
 
         /// <summary>

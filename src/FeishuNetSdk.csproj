@@ -16,7 +16,7 @@
         <Copyright>MIT</Copyright>
         <Description>适用于飞书开放平台的.Net开发包</Description>
         <PackageLicenseFile>LICENSE</PackageLicenseFile>
-        <Version>4.4.1</Version>
+        <Version>4.4.2</Version>
         <IncludeSymbols>True</IncludeSymbols>
         <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     </PropertyGroup>
@@ -33,8 +33,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="10.0.0" />
-        <PackageReference Include="WebApiClientCore.Extensions.OAuths" Version="2.1.5" />
+        <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="11.0.1" />
+        <PackageReference Include="WebApiClientCore.Extensions.OAuths" Version="2.1.6" />
     </ItemGroup>
 
 </Project>

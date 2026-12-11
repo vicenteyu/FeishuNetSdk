@@ -3,7 +3,7 @@
 <tr><td colspan="3">GetEventV1OutboundIp</td></tr>
 <tr><td rowspan="2">2</td><td rowspan="2">2024-10-11</td><td>&#10003;</td><td>帐号</td><td>批量获取脱敏的用户登录信息</td></tr>
 <tr><td colspan="3">PostPassportV1SessionsQuery</td></tr>
-<tr><td rowspan="2">3</td><td rowspan="2">2026-04-07</td><td>&#10003;</td><td>通讯录</td><td>通过手机号或邮箱获取用户 ID</td></tr>
+<tr><td rowspan="2">3</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>通过手机号或邮箱获取用户 ID</td></tr>
 <tr><td colspan="3">PostContactV3UsersBatchGetId</td></tr>
 <tr><td rowspan="2">4</td><td rowspan="2">2024-12-18</td><td>&#10003;</td><td>消息与群组</td><td>解散群</td></tr>
 <tr><td colspan="3">DeleteImV1ChatsByChatId</td></tr>
@@ -637,7 +637,7 @@
 <tr><td colspan="3">PostAttendanceV1Shifts</td></tr>
 <tr><td rowspan="2">319</td><td rowspan="2">2026-05-07</td><td>&#10003;</td><td>考勤打卡</td><td>删除班次</td></tr>
 <tr><td colspan="3">DeleteAttendanceV1ShiftsByShiftId</td></tr>
-<tr><td rowspan="2">320</td><td rowspan="2">2026-05-07</td><td>&#10003;</td><td>考勤打卡</td><td>按 ID 查询班次</td></tr>
+<tr><td rowspan="2">320</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>考勤打卡</td><td>按 ID 查询班次</td></tr>
 <tr><td colspan="3">GetAttendanceV1ShiftsByShiftId</td></tr>
 <tr><td rowspan="2">321</td><td rowspan="2">2026-05-07</td><td>&#10003;</td><td>考勤打卡</td><td>按名称查询班次</td></tr>
 <tr><td colspan="3">PostAttendanceV1ShiftsQuery</td></tr>
@@ -1333,7 +1333,7 @@
 <tr><td colspan="3">GetCorehrV1WorkingHoursTypes</td></tr>
 <tr><td rowspan="2">667</td><td rowspan="2">2023-07-14</td><td>&#10003;</td><td>飞书人事</td><td>查询单个货币信息</td></tr>
 <tr><td colspan="3">GetCorehrV1CurrenciesByCurrencyId</td></tr>
-<tr><td rowspan="2">668</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>通讯录</td><td>获取单个用户信息</td></tr>
+<tr><td rowspan="2">668</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>获取单个用户信息</td></tr>
 <tr><td colspan="3">GetContactV3UsersByUserId</td></tr>
 <tr><td rowspan="2">669</td><td rowspan="2">2024-09-25</td><td>&#10003;</td><td>消息与群组</td><td>编辑消息</td></tr>
 <tr><td colspan="3">PutImV1MessagesByMessageId</td></tr>
@@ -1365,7 +1365,7 @@
 <tr><td colspan="3">PostCorehrV1JobDatas</td></tr>
 <tr><td rowspan="2">683</td><td rowspan="2">2025-08-14</td><td>&#10003;</td><td>飞书人事</td><td>删除任职信息</td></tr>
 <tr><td colspan="3">DeleteCorehrV1JobDatasByJobDataId</td></tr>
-<tr><td rowspan="2">684</td><td rowspan="2">2025-05-27</td><td>&#10003;</td><td>飞书人事</td><td>更新任职信息</td></tr>
+<tr><td rowspan="2">684</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事</td><td>更新任职信息</td></tr>
 <tr><td colspan="3">PatchCorehrV1JobDatasByJobDataId</td></tr>
 <tr><td rowspan="2">685</td><td rowspan="2">2024-12-27</td><td>&#10003;</td><td>飞书人事</td><td><span style="color:red;">[不推荐]</span> 查询单个任职信息</td></tr>
 <tr><td colspan="3">GetCorehrV1JobDatasByJobDataId</td></tr>
@@ -1547,15 +1547,15 @@
 <tr><td colspan="3">PostHireV1JobsByJobIdUpdateConfig</td></tr>
 <tr><td rowspan="2">774</td><td rowspan="2">2024-08-28</td><td>&#10003;</td><td>招聘</td><td>获取职位类别列表</td></tr>
 <tr><td colspan="3">GetHireV1JobTypes</td></tr>
-<tr><td rowspan="2">775</td><td rowspan="2">2025-07-01</td><td>&#10003;</td><td>招聘</td><td>创建招聘需求</td></tr>
+<tr><td rowspan="2">775</td><td rowspan="2">2026-11-26</td><td>&#10003;</td><td>招聘</td><td>创建招聘需求</td></tr>
 <tr><td colspan="3">PostHireV1JobRequirements</td></tr>
-<tr><td rowspan="2">776</td><td rowspan="2">2026-01-26</td><td>&#10003;</td><td>招聘</td><td>获取招聘需求信息</td></tr>
+<tr><td rowspan="2">776</td><td rowspan="2">2026-11-26</td><td>&#10003;</td><td>招聘</td><td>获取招聘需求信息</td></tr>
 <tr><td colspan="3">PostHireV1JobRequirementsSearch</td></tr>
-<tr><td rowspan="2">777</td><td rowspan="2">2025-02-26</td><td>&#10003;</td><td>招聘</td><td>获取招聘需求列表</td></tr>
+<tr><td rowspan="2">777</td><td rowspan="2">2026-11-26</td><td>&#10003;</td><td>招聘</td><td>获取招聘需求列表</td></tr>
 <tr><td colspan="3">GetHireV1JobRequirements</td></tr>
-<tr><td rowspan="2">778</td><td rowspan="2">2025-07-01</td><td>&#10003;</td><td>招聘</td><td>更新招聘需求</td></tr>
+<tr><td rowspan="2">778</td><td rowspan="2">2026-11-26</td><td>&#10003;</td><td>招聘</td><td>更新招聘需求</td></tr>
 <tr><td colspan="3">PutHireV1JobRequirementsByJobRequirementId</td></tr>
-<tr><td rowspan="2">779</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>通讯录</td><td>批量获取用户信息</td></tr>
+<tr><td rowspan="2">779</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>批量获取用户信息</td></tr>
 <tr><td colspan="3">GetContactV3UsersBatch</td></tr>
 <tr><td rowspan="2">780</td><td rowspan="2">2024-09-25</td><td>&#10003;</td><td>消息与群组</td><td>发送电话加急</td></tr>
 <tr><td colspan="3">PatchImV1MessagesByMessageIdUrgentPhone</td></tr>
@@ -1777,7 +1777,7 @@
 <tr><td colspan="3">GetLingoV1Classifications</td></tr>
 <tr><td rowspan="2">889</td><td rowspan="2">2023-10-25</td><td>&#10003;</td><td>词典</td><td>获取词库列表</td></tr>
 <tr><td colspan="3">GetLingoV1Repos</td></tr>
-<tr><td rowspan="2">890</td><td rowspan="2">2026-11-18</td><td>&#10003;</td><td>通讯录</td><td>获取部门直属用户列表</td></tr>
+<tr><td rowspan="2">890</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>获取部门直属用户列表</td></tr>
 <tr><td colspan="3">GetContactV3UsersFindByDepartment</td></tr>
 <tr><td rowspan="2">891</td><td rowspan="2">2025-09-10</td><td>&#10003;</td><td>消息与群组</td><td>延时更新消息卡片</td></tr>
 <tr><td colspan="3">PostInteractiveV1CardUpdate</td></tr>
@@ -2737,21 +2737,21 @@
 <tr><td colspan="3">PostBaseV2AppsByAppTokenRoles</td></tr>
 <tr><td rowspan="2">1369</td><td rowspan="2">2025-06-06</td><td>&#10003;</td><td>多维表格</td><td>更新自定义角色</td></tr>
 <tr><td colspan="3">PutBaseV2AppsByAppTokenRolesByRoleId</td></tr>
-<tr><td rowspan="2">1370</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>更新默认成本中心</td></tr>
+<tr><td rowspan="2">1370</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>更新默认成本中心</td></tr>
 <tr><td colspan="3">PostCorehrV2DefaultCostCentersUpdateVersion</td></tr>
-<tr><td rowspan="2">1371</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>删除默认成本中心</td></tr>
+<tr><td rowspan="2">1371</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>删除默认成本中心</td></tr>
 <tr><td colspan="3">PostCorehrV2DefaultCostCentersRemoveVersion</td></tr>
-<tr><td rowspan="2">1372</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>添加默认成本中心</td></tr>
+<tr><td rowspan="2">1372</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>添加默认成本中心</td></tr>
 <tr><td colspan="3">PostCorehrV2DefaultCostCentersCreateVersion</td></tr>
-<tr><td rowspan="2">1373</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>查询默认成本中心</td></tr>
+<tr><td rowspan="2">1373</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>查询默认成本中心</td></tr>
 <tr><td colspan="3">PostCorehrV2DefaultCostCentersBatchQuery</td></tr>
-<tr><td rowspan="2">1374</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>更新成本分摊</td></tr>
+<tr><td rowspan="2">1374</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>更新成本分摊</td></tr>
 <tr><td colspan="3">PostCorehrV2CostAllocationsUpdateVersion</td></tr>
-<tr><td rowspan="2">1375</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>删除成本分摊</td></tr>
+<tr><td rowspan="2">1375</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>删除成本分摊</td></tr>
 <tr><td colspan="3">PostCorehrV2CostAllocationsRemoveVersion</td></tr>
-<tr><td rowspan="2">1376</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>创建成本分摊</td></tr>
+<tr><td rowspan="2">1376</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>创建成本分摊</td></tr>
 <tr><td colspan="3">PostCorehrV2CostAllocationsCreateVersion</td></tr>
-<tr><td rowspan="2">1377</td><td rowspan="2">2025-04-23</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>查询成本分摊</td></tr>
+<tr><td rowspan="2">1377</td><td rowspan="2">2026-12-03</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>查询成本分摊</td></tr>
 <tr><td colspan="3">PostCorehrV2CostAllocationsBatchQuery</td></tr>
 <tr><td rowspan="2">1378</td><td rowspan="2">2025-04-28</td><td>&#10003;</td><td>邮箱</td><td>将公共邮箱移至回收站</td></tr>
 <tr><td colspan="3">DeleteMailV1PublicMailboxesByPublicMailboxIdRemoveToRecycleBin</td></tr>
@@ -2803,7 +2803,7 @@
 <tr><td colspan="3">GetMdmV3CountryRegions</td></tr>
 <tr><td rowspan="2">1402</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>删除部门</td></tr>
 <tr><td colspan="3">DeleteDirectoryV1DepartmentsByDepartmentId</td></tr>
-<tr><td rowspan="2">1403</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工信息</td></tr>
+<tr><td rowspan="2">1403</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工信息</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesMget</td></tr>
 <tr><td rowspan="2">1404</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>创建部门</td></tr>
 <tr><td colspan="3">PostDirectoryV1Departments</td></tr>
@@ -2813,11 +2813,11 @@
 <tr><td colspan="3">PostDirectoryV1DepartmentsSearch</td></tr>
 <tr><td rowspan="2">1407</td><td rowspan="2">2026-10-22</td><td>&#10003;</td><td>组织架构</td><td>离职员工</td></tr>
 <tr><td colspan="3">DeleteDirectoryV1EmployeesByEmployeeId</td></tr>
-<tr><td rowspan="2">1408</td><td rowspan="2">2025-08-20</td><td>&#10003;</td><td>组织架构</td><td>搜索员工信息</td></tr>
+<tr><td rowspan="2">1408</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>搜索员工信息</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesSearch</td></tr>
 <tr><td rowspan="2">1409</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>创建员工</td></tr>
 <tr><td colspan="3">PostDirectoryV1Employees</td></tr>
-<tr><td rowspan="2">1410</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>更新员工信息</td></tr>
+<tr><td rowspan="2">1410</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>更新员工信息</td></tr>
 <tr><td colspan="3">PatchDirectoryV1EmployeesByEmployeeId</td></tr>
 <tr><td rowspan="2">1411</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工列表</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesFilter</td></tr>
@@ -2997,7 +2997,7 @@
 <tr><td colspan="3">GetSecurityAndComplianceV1UserMigrationsByUserId</td></tr>
 <tr><td rowspan="2">1499</td><td rowspan="2">2026-11-04</td><td>&#10003;</td><td>安全合规</td><td>批量获取用户迁移状态</td></tr>
 <tr><td colspan="3">PostSecurityAndComplianceV1UserMigrationsSearch</td></tr>
-<tr><td rowspan="2">1500</td><td rowspan="2">2026-03-17</td><td>&#10003;</td><td>通讯录</td><td>通过 ID 获取用户姓名</td></tr>
+<tr><td rowspan="2">1500</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>通过 ID 获取用户姓名</td></tr>
 <tr><td colspan="3">PostContactV3UsersBasicBatch</td></tr>
 <tr><td rowspan="2">1501</td><td rowspan="2">2026-05-21</td><td>&#10003;</td><td>应用信息</td><td>提交发布自建应用</td></tr>
 <tr><td colspan="3">PostApplicationV7ApplicationsByAppIdPublish</td></tr>
@@ -3221,6 +3221,10 @@
 <tr><td colspan="3">PostCorehrV2SeverancePaysSubmit</td></tr>
 <tr><td rowspan="2">1611</td><td rowspan="2">2026-11-11</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>编辑被动解除补偿金信息</td></tr>
 <tr><td colspan="3">PostCorehrV2SeverancePaysEdit</td></tr>
-<tr><td rowspan="2">1612</td><td rowspan="2">2026-11-18</td><td>新增</td><td>飞书人事（企业版）</td><td>撤销被动解除补偿金业务单</td></tr>
+<tr><td rowspan="2">1612</td><td rowspan="2">2026-11-18</td><td>&#10003;</td><td>飞书人事（企业版）</td><td>撤销被动解除补偿金业务单</td></tr>
 <tr><td colspan="3">PostCorehrV2SeverancePaysRevoke</td></tr>
+<tr><td rowspan="2">1613</td><td rowspan="2">2026-11-23</td><td>新增</td><td>飞书人事（企业版）</td><td>加签/减签审批人</td></tr>
+<tr><td colspan="3">PostCorehrV2PreHiresByPreHireIdAddOrRemoveApprover</td></tr>
+<tr><td rowspan="2">1614</td><td rowspan="2">2026-11-27</td><td>新增</td><td>飞书人事（企业版）</td><td>获取入职流程列表</td></tr>
+<tr><td colspan="3">GetCorehrV2OnboardingFlows</td></tr>
 </tbody></table>

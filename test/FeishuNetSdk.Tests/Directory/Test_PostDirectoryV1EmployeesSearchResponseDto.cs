@@ -201,7 +201,7 @@ public class Test_PostDirectoryV1EmployeesSearchResponseDto : TestBase
                     "data_source": 1,
                     "geo_name": "boe",
                     "subscription_ids": [
-                        "458694723562"
+                       458694723562
                     ]
                 },
                 "work_info": {

@@ -4,7 +4,7 @@
 // Created          : 2024-09-07
 //
 // Last Modified By : yxr
-// Last Modified On : 2024-09-07
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="ApprovalInstanceRemedyGroupUpdateV4EventBodyDto.cs" company="Vicente Yu">
 //     MIT
@@ -52,14 +52,14 @@ public record ApprovalInstanceRemedyGroupUpdateV4EventBodyDto() : EventBodyDto("
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("start_time")]
-        public int? StartTime { get; set; }
+        public long? StartTime { get; set; }
 
         /// <summary>
         /// <para>审批结束时间，秒级时间戳。</para>
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("end_time")]
-        public int? EndTime { get; set; }
+        public long? EndTime { get; set; }
 
         /// <summary>
         /// <para>补卡时间，毫秒级时间戳。</para>

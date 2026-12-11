@@ -4,7 +4,7 @@
 // Created          : 2025-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-06-24
+// Last Modified On : 2026-12-07
 // ************************************************************************
 // <copyright file="Test_GetHireV1JobRequirementsResponseDto.cs" company="Vicente Yu">
 //     MIT
@@ -176,7 +176,13 @@ public class Test_GetHireV1JobRequirementsResponseDto : TestBase
                 "employment_job_id": "6807407987381831949",
                 "position_id": "7094136522860922111",
                 "completion_time": "1736846689278",
-                "approval_status": 1
+                "approval_status": 1,
+                "count_data": {
+                    "offer_count": 1,
+                    "pre_hire_count": 2,
+                    "complete_count": 3
+                },
+                "employee_subtype_id": "7703482335863064108"
             }
         ]
     }

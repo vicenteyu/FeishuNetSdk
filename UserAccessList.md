@@ -223,7 +223,7 @@
 <tr><td colspan="3">PostBitableV1AppsByAppTokenTablesByTableIdRecordsBatchCreate</td></tr>
 <tr><td rowspan="2">112</td><td rowspan="2">2024-11-28</td><td>&#10003;</td><td>多维表格</td><td>更新多条记录</td></tr>
 <tr><td colspan="3">PostBitableV1AppsByAppTokenTablesByTableIdRecordsBatchUpdate</td></tr>
-<tr><td rowspan="2">113</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>通讯录</td><td>获取单个用户信息</td></tr>
+<tr><td rowspan="2">113</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>获取单个用户信息</td></tr>
 <tr><td colspan="3">GetContactV3UsersByUserId</td></tr>
 <tr><td rowspan="2">114</td><td rowspan="2">2024-12-11</td><td>&#10003;</td><td>消息与群组</td><td>Pin 消息</td></tr>
 <tr><td colspan="3">PostImV1Pins</td></tr>
@@ -445,7 +445,7 @@
 <tr><td colspan="3">GetVcV1RoomsByRoomId</td></tr>
 <tr><td rowspan="2">223</td><td rowspan="2">2023-07-14</td><td><span style="color:red;">删除</span></td><td>视频会议</td><td>批量查询会议室详情</td></tr>
 <tr><td colspan="3">PostVcV1RoomsMget</td></tr>
-<tr><td rowspan="2">224</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>通讯录</td><td>批量获取用户信息</td></tr>
+<tr><td rowspan="2">224</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>批量获取用户信息</td></tr>
 <tr><td colspan="3">GetContactV3UsersBatch</td></tr>
 <tr><td rowspan="2">225</td><td rowspan="2">2026-06-11</td><td>&#10003;</td><td>消息与群组</td><td>搜索对用户或机器人可见的群列表</td></tr>
 <tr><td colspan="3">GetImV1ChatsSearch</td></tr>
@@ -667,7 +667,7 @@
 <tr><td colspan="3">GetTaskV2Comments</td></tr>
 <tr><td rowspan="2">334</td><td rowspan="2">2023-11-06</td><td>&#10003;</td><td>任务</td><td>上传附件</td></tr>
 <tr><td colspan="3">PostTaskV2AttachmentsUpload</td></tr>
-<tr><td rowspan="2">335</td><td rowspan="2">2026-11-18</td><td>&#10003;</td><td>通讯录</td><td>获取部门直属用户列表</td></tr>
+<tr><td rowspan="2">335</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>获取部门直属用户列表</td></tr>
 <tr><td colspan="3">GetContactV3UsersFindByDepartment</td></tr>
 <tr><td rowspan="2">336</td><td rowspan="2">2025-05-26</td><td>&#10003;</td><td>消息与群组</td><td>更新群公告信息</td></tr>
 <tr><td colspan="3">PatchImV1ChatsByChatIdAnnouncement</td></tr>
@@ -849,7 +849,7 @@
 <tr><td colspan="3">GetDriveV1Files</td></tr>
 <tr><td rowspan="2">425</td><td rowspan="2">2024-11-28</td><td>&#10003;</td><td>云文档</td><td>获取文件夹元数据</td></tr>
 <tr><td colspan="3">GetDriveExplorerV2FolderByFolderTokenMeta</td></tr>
-<tr><td rowspan="2">426</td><td rowspan="2">2025-04-17</td><td>&#10003;</td><td>通讯录</td><td>搜索用户</td></tr>
+<tr><td rowspan="2">426</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>搜索用户</td></tr>
 <tr><td colspan="3">GetSearchV1User</td></tr>
 <tr><td rowspan="2">427</td><td rowspan="2">2026-10-27</td><td>&#10003;</td><td>云文档</td><td>新建文件夹</td></tr>
 <tr><td colspan="3">PostDriveV1FilesCreateFolder</td></tr>
@@ -889,7 +889,7 @@
 <tr><td colspan="3">DeleteDriveV1FilesByFileTokenDeleteSubscribe</td></tr>
 <tr><td rowspan="2">445</td><td rowspan="2">2025-04-08</td><td>&#10003;</td><td>云文档</td><td>查询云文档事件订阅状态</td></tr>
 <tr><td colspan="3">GetDriveV1FilesByFileTokenGetSubscribe</td></tr>
-<tr><td rowspan="2">446</td><td rowspan="2">2025-06-09</td><td>&#10003;</td><td>云文档</td><td>搜索云文档</td></tr>
+<tr><td rowspan="2">446</td><td rowspan="2">2025-06-09</td><td><span style="color:red;">删除</span></td><td>云文档</td><td>搜索云文档</td></tr>
 <tr><td colspan="3">PostSuiteDocsApiSearchObject</td></tr>
 <tr><td rowspan="2">447</td><td rowspan="2">2024-10-23</td><td>&#10003;</td><td>云文档</td><td>上传文件</td></tr>
 <tr><td colspan="3">PostDriveV1FilesUploadAll</td></tr>
@@ -1215,7 +1215,7 @@
 <tr><td colspan="3">PostAilyV1AppsByAppIdDataAssetsUploadFile</td></tr>
 <tr><td rowspan="2">608</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>删除部门</td></tr>
 <tr><td colspan="3">DeleteDirectoryV1DepartmentsByDepartmentId</td></tr>
-<tr><td rowspan="2">609</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工信息</td></tr>
+<tr><td rowspan="2">609</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工信息</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesMget</td></tr>
 <tr><td rowspan="2">610</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>创建部门</td></tr>
 <tr><td colspan="3">PostDirectoryV1Departments</td></tr>
@@ -1225,11 +1225,11 @@
 <tr><td colspan="3">PostDirectoryV1DepartmentsSearch</td></tr>
 <tr><td rowspan="2">613</td><td rowspan="2">2026-10-22</td><td>&#10003;</td><td>组织架构</td><td>离职员工</td></tr>
 <tr><td colspan="3">DeleteDirectoryV1EmployeesByEmployeeId</td></tr>
-<tr><td rowspan="2">614</td><td rowspan="2">2025-08-20</td><td>&#10003;</td><td>组织架构</td><td>搜索员工信息</td></tr>
+<tr><td rowspan="2">614</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>搜索员工信息</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesSearch</td></tr>
 <tr><td rowspan="2">615</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>创建员工</td></tr>
 <tr><td colspan="3">PostDirectoryV1Employees</td></tr>
-<tr><td rowspan="2">616</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>更新员工信息</td></tr>
+<tr><td rowspan="2">616</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>组织架构</td><td>更新员工信息</td></tr>
 <tr><td colspan="3">PatchDirectoryV1EmployeesByEmployeeId</td></tr>
 <tr><td rowspan="2">617</td><td rowspan="2">2026-11-19</td><td>&#10003;</td><td>组织架构</td><td>批量获取员工列表</td></tr>
 <tr><td colspan="3">PostDirectoryV1EmployeesFilter</td></tr>
@@ -1321,7 +1321,7 @@
 <tr><td colspan="3">GetSecurityAndComplianceV1UserMigrationsByUserId</td></tr>
 <tr><td rowspan="2">661</td><td rowspan="2">2026-11-04</td><td>&#10003;</td><td>安全合规</td><td>批量获取用户迁移状态</td></tr>
 <tr><td colspan="3">PostSecurityAndComplianceV1UserMigrationsSearch</td></tr>
-<tr><td rowspan="2">662</td><td rowspan="2">2026-03-17</td><td>&#10003;</td><td>通讯录</td><td>通过 ID 获取用户姓名</td></tr>
+<tr><td rowspan="2">662</td><td rowspan="2">2026-12-10</td><td>&#10003;</td><td>通讯录</td><td>通过 ID 获取用户姓名</td></tr>
 <tr><td colspan="3">PostContactV3UsersBasicBatch</td></tr>
 <tr><td rowspan="2">663</td><td rowspan="2">2026-05-21</td><td>&#10003;</td><td>应用信息</td><td>提交发布自建应用</td></tr>
 <tr><td colspan="3">PostApplicationV7ApplicationsByAppIdPublish</td></tr>
@@ -1473,9 +1473,9 @@
 <tr><td colspan="3">PostSparkV1Apps</td></tr>
 <tr><td rowspan="2">737</td><td rowspan="2">2026-05-25</td><td>&#10003;</td><td>画板</td><td>批量删除节点</td></tr>
 <tr><td colspan="3">DeleteBoardV1WhiteboardsByWhiteboardIdNodesBatchDelete</td></tr>
-<tr><td rowspan="2">738</td><td rowspan="2">2026-05-28</td><td>&#10003;</td><td>视频会议</td><td>订阅会议变更事件</td></tr>
+<tr><td rowspan="2">738</td><td rowspan="2">2026-05-28</td><td><span style="color:red;">删除</span></td><td>视频会议</td><td>订阅会议变更事件</td></tr>
 <tr><td colspan="3">PostVcV1MeetingsSubscription</td></tr>
-<tr><td rowspan="2">739</td><td rowspan="2">2026-05-28</td><td>&#10003;</td><td>视频会议</td><td>取消订阅会议变更事件</td></tr>
+<tr><td rowspan="2">739</td><td rowspan="2">2026-05-28</td><td><span style="color:red;">删除</span></td><td>视频会议</td><td>取消订阅会议变更事件</td></tr>
 <tr><td colspan="3">PostVcV1MeetingsUnsubscription</td></tr>
 <tr><td rowspan="2">740</td><td rowspan="2">2026-05-28</td><td><span style="color:red;">删除</span></td><td>妙记</td><td>订阅妙记变更事件</td></tr>
 <tr><td colspan="3">PostMinutesV1MinutesSubscription</td></tr>
@@ -1661,22 +1661,24 @@
 <tr><td colspan="3">GetCompensationV1Plans</td></tr>
 <tr><td rowspan="2">831</td><td rowspan="2">2026-11-03</td><td>&#10003;</td><td>招聘</td><td>获取职位详情</td></tr>
 <tr><td colspan="3">GetHireV1JobsByJobIdGetDetail</td></tr>
-<tr><td rowspan="2">832</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>获取拦截发件人列表</td></tr>
+<tr><td rowspan="2">832</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>获取拦截发件人列表</td></tr>
 <tr><td colspan="3">GetMailV1UserMailboxesByUserMailboxIdBlockedSenders</td></tr>
-<tr><td rowspan="2">833</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>获取信任发件人列表</td></tr>
+<tr><td rowspan="2">833</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>获取信任发件人列表</td></tr>
 <tr><td colspan="3">GetMailV1UserMailboxesByUserMailboxIdAllowSenders</td></tr>
-<tr><td rowspan="2">834</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>批量创建信任发件人</td></tr>
+<tr><td rowspan="2">834</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>批量创建信任发件人</td></tr>
 <tr><td colspan="3">PostMailV1UserMailboxesByUserMailboxIdAllowSendersBatchCreate</td></tr>
-<tr><td rowspan="2">835</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>批量删除拦截发件人</td></tr>
+<tr><td rowspan="2">835</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>批量删除拦截发件人</td></tr>
 <tr><td colspan="3">PostMailV1UserMailboxesByUserMailboxIdBlockedSendersBatchRemove</td></tr>
-<tr><td rowspan="2">836</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>批量创建拦截发件人</td></tr>
+<tr><td rowspan="2">836</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>批量创建拦截发件人</td></tr>
 <tr><td colspan="3">PostMailV1UserMailboxesByUserMailboxIdBlockedSendersBatchCreate</td></tr>
-<tr><td rowspan="2">837</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>批量删除信任发件人</td></tr>
+<tr><td rowspan="2">837</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>批量删除信任发件人</td></tr>
 <tr><td colspan="3">PostMailV1UserMailboxesByUserMailboxIdAllowSendersBatchRemove</td></tr>
-<tr><td rowspan="2">838</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>获取自动回复图片下载链接</td></tr>
+<tr><td rowspan="2">838</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>获取自动回复图片下载链接</td></tr>
 <tr><td colspan="3">GetMailV1UserMailboxesByUserMailboxIdSettingsAutoReplyImagesDownloadUrl</td></tr>
-<tr><td rowspan="2">839</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>更新自动回复</td></tr>
+<tr><td rowspan="2">839</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>更新自动回复</td></tr>
 <tr><td colspan="3">PutMailV1UserMailboxesByUserMailboxIdSettingsAutoReply</td></tr>
-<tr><td rowspan="2">840</td><td rowspan="2">2026-11-17</td><td>新增</td><td>邮箱</td><td>获取自动回复</td></tr>
+<tr><td rowspan="2">840</td><td rowspan="2">2026-11-17</td><td>&#10003;</td><td>邮箱</td><td>获取自动回复</td></tr>
 <tr><td colspan="3">GetMailV1UserMailboxesByUserMailboxIdSettingsAutoReply</td></tr>
+<tr><td rowspan="2">841</td><td rowspan="2">2026-12-09</td><td>新增</td><td>飞书妙搭</td><td>查询应用日志</td></tr>
+<tr><td colspan="3">PostSparkV1AppsByAppIdSearchLogs</td></tr>
 </tbody></table>

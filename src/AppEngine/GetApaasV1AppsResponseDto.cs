@@ -4,7 +4,7 @@
 // Created          : 2024-06-24
 //
 // Last Modified By : yxr
-// Last Modified On : 2025-07-26
+// Last Modified On : 2026-12-11
 // ************************************************************************
 // <copyright file="GetApaasV1AppsResponseDto.cs" company="Vicente Yu">
 //     MIT
@@ -120,12 +120,12 @@ public record GetApaasV1AppsResponseDto : IPageableResponse<GetApaasV1AppsRespon
         /// <para>必填：否</para>
         /// </summary>
         [JsonPropertyName("app_roles_info")]
-        public AppAppRolesInfo? AppRolesInfo { get; set; }
+        public AppRolesInfoSuffix? AppRolesInfo { get; set; }
 
         /// <summary>
         /// <para>aPaaS 产品应用的成员管理信息</para>
         /// </summary>
-        public record AppAppRolesInfo
+        public record AppRolesInfoSuffix
         {
             /// <summary>
             /// <para>aPaaS 产品应用管理员的 ID</para>
